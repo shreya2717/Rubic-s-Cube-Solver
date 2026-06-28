@@ -159,17 +159,6 @@ Cube Solved Successfully!
 
 ---
 
-## 👩‍💻 Author
-
-**Shreya Bhattacharya**
-
-Electronics & Communication Engineering
-
-**Skills:** C++, Data Structures & Algorithms, Embedded Systems, IoT
-
-GitHub: https://github.com/shreya2717
-
----
 
 ## ⭐ Acknowledgements
 
