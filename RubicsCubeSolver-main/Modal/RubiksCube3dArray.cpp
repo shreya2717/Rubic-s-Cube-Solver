@@ -32,7 +32,7 @@ private:
                 //first row - last col,
                 //second - second,
                 //third row - first col
-                cube[faceIndex][i][2-i] = temp[i][j];
+                cube[faceIndex][j][2-i] = temp[i][j];
             }
         }
     }
@@ -57,7 +57,7 @@ public:
         for (int face = 0; face < 6; face++) {
             for (int i = 0; i < 3; i++) {
                     for (int j = 0; j < 3; j++) {
-                        cube[face][i][j] = getColorLetter(COLOR(face));
+                        cube[face][i][j] = "GBORWY"[face];
                     }
             }
         }
@@ -299,3 +299,5 @@ public:
 
 
 #endif //RUBIKSCUBE3DARRAY_H
+
+
