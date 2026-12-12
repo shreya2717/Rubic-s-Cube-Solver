@@ -11,7 +11,7 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:8080",
-        "http://127.0.0.1:8080"
+        "http://127.0.0.1:8080", "https://rubiks-cube-solver-blue.vercel.app"
     ],
     allow_credentials=False,
     allow_methods=["*"],
@@ -86,4 +86,5 @@ def solve_cube(request: SolveRequest):
             status_code=500,
             detail=str(error)
         )
+
 
