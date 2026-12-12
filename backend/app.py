@@ -4,6 +4,7 @@ from pydantic import BaseModel
 from pathlib import Path
 from typing import Literal
 import subprocess
+import os
 import json
 app = FastAPI(title="Rubiks Cube Solver API")
 app.add_middleware(
@@ -19,7 +20,7 @@ app.add_middleware(
 CPP_EXE = (
     Path(__file__).resolve().parent.parent
     / "RubicsCubeSolver-main"
-    / "cube_api.exe"
+    / ("cube_api.exe" if os.name == "nt" else "cube_api")
 )
 VALID_MOVES = {
     face + suffix
@@ -85,3 +86,4 @@ def solve_cube(request: SolveRequest):
             status_code=500,
             detail=str(error)
         )
+
